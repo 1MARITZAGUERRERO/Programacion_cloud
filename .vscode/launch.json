@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/maryg/Documents/TEC/Ene_mar_2026/Computo en la nube/Semana3_26_01_feb/SumaParalela",
+      "program": "/Users/maryg/Documents/TEC/Ene_mar_2026/Computo en la nube/Semana3_26_01_feb/SumaParalela/build/Debug/outDebug"
+    }
+  ]
+}
